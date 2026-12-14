@@ -70,9 +70,11 @@ I am an Associate Professor at the [School of Information Science and Technology
 
 ## Research Papers
 
-### 2026
+### 2027
 
-- <span class="pub-venue">TPAMI 2026</span> **Yu-Bang Zheng**, Xi-Le Zhao\*, Heng-Chao Li\*, Junhua Zeng, Chao Li, Qibin Zhao, Ting-Zhu Huang, Qing Zhu, “A Structure-Revealing Tensor Network Paradigm and Its Applications,” _IEEE Transactions on Pattern Analysis and Machine Intelligence_, 2026. [[Website]](https://ieeexplore.ieee.org/document/11699103) [[PDF]](https://yubangzheng.github.io/papers/TPAMI_SVDinsTN_Zheng.pdf) [[Code_MATLAB]](https://yubangzheng.github.io/codes/code_SVDinsTN.zip) [[Code_Python]](https://yubangzheng.github.io/codes/code_SVDinsTN_Python.zip)
+- <span class="pub-venue">TPAMI 2027</span> **Yu-Bang Zheng**, Xi-Le Zhao\*, Heng-Chao Li\*, Junhua Zeng, Chao Li, Qibin Zhao, Ting-Zhu Huang, Qing Zhu, “A Structure-Revealing Tensor Network Paradigm and Its Applications,” _IEEE Transactions on Pattern Analysis and Machine Intelligence_, 2027. [[Website]](https://ieeexplore.ieee.org/document/11699103) [[PDF]](https://yubangzheng.github.io/papers/TPAMI_SVDinsTN_Zheng.pdf) [[Code_MATLAB]](https://yubangzheng.github.io/codes/code_SVDinsTN.zip) [[Code_Python]](https://yubangzheng.github.io/codes/code_SVDinsTN_Python.zip)
+- 
+### 2026
 
 - <span class="pub-venue">CVPR 2026</span> Zhi-Wei Shi, **Yu-Bang Zheng\***, Heng-Chao Li, “Self-Attention Driven Tensor Representation for High-Order Data Recovery,” _Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)_, 2026. [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.pdf) [[Poster]](https://yubangzheng.github.io/papers/Poster_SADTR.pdf) <span class="publication-note">Poster Highlight</span>
 
