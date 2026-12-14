@@ -17,7 +17,7 @@ author_profile: true
 
 - Zhi-Wei Shi, **Yu-Bang Zheng\***, Heng-Chao Li, “Self-Attention Driven Tensor Representation for High-Order Data Recovery,” _Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 26399-26408, 2026. [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.pdf) [[Poster]](https://yubangzheng.github.io/papers/Poster_SADTR.pdf) (<span style="color:red">Poster Highlight</span>)
 
-- Tian-Yu Ma, Heng-Chao Li, **Yu-Bang Zheng\***, Lianru Gao, Qian Du, “Low-Rank Tensor Representation Learning Network for Robust Hyperspectral Image Classification Against Adversarial Attacks,” _IEEE Transactions on Circuits and Systems for Video Technology_, DOI: 10.1109/TCSVT.2026.3727195, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11667064)
+- Tian-Yu Ma, Heng-Chao Li, **Yu-Bang Zheng\***, Lianru Gao, Qian Du, “Low-Rank Tensor Representation Learning Network for Robust Hyperspectral Image Classification Against Adversarial Attacks,” _IEEE Transactions on Circuits and Systems for Video Technology_, vol. 36, no. 12, pp. 18700-18714, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11667064)
 
 - Ke-Xin Li, Jia-Jie Yin, **Yu-Bang Zheng\***, Heng-Chao Li, “Bilateral Tensor Ring Decomposition for Moving Infrared Small Targets Detection,” _Science China Technological Sciences_, 2026.
 
