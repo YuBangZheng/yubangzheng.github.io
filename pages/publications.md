@@ -13,6 +13,10 @@ author_profile: true
 
 - **Yu-Bang Zheng**, Xi-Le Zhao\*, Heng-Chao Li\*, Junhua Zeng, Chao Li, Qibin Zhao, Ting-Zhu Huang, Qing Zhu, “A Structure-Revealing Tensor Network Paradigm and Its Applications,” _IEEE Transactions on Pattern Analysis and Machine Intelligence_, vol. 49, no. 1, pp. 560-577, 2027. [[Website]](https://ieeexplore.ieee.org/document/11699103) [[PDF]](https://yubangzheng.github.io/papers/TPAMI_SVDinsTN_Zheng.pdf) [[Code_MATLAB]](https://yubangzheng.github.io/codes/code_SVDinsTN.zip) [[Code_Python]](https://yubangzheng.github.io/codes/code_SVDinsTN_Python.zip)
 
+Jia-Le Ma, **Yu-Bang Zheng**, Zhi-Wei Shi, Heng-Chao Li, Jian-Li Wang, Chun-Zhong Li\*, “Bilateral Tensor Ring Decomposition With Spectral–Temporal Factor Regularization for Thick Cloud Removal,” _IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing_, vol. 20, pp. 1022-1035, 2027. [[Website]](https://ieeexplore.ieee.org/document/11782672)
+
+
+
 ### 2026
 
 - Zhi-Wei Shi, **Yu-Bang Zheng\***, Heng-Chao Li, “Self-Attention Driven Tensor Representation for High-Order Data Recovery,” _Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 26399-26408, 2026. [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.pdf) [[Poster]](https://yubangzheng.github.io/papers/Poster_SADTR.pdf) (<span style="color:red">Poster Highlight</span>)
@@ -25,7 +29,7 @@ author_profile: true
 
 - Wen-Jie Zheng, Xi-Le Zhao\*, **Yu-Bang Zheng**, Teng-Yu Ji, “Neural Operator-Based Continuous Tensor Representation for Thick Cloud Removal in Multi-Resolution Remote Sensing Images,” _IEEE Transactions on Geoscience and Remote Sensing_, vol. 64, art no. 5408312, pp. 1-12, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11683291)
 
-- Zhe-Min Wei, **Yu-Bang Zheng**, Heng-Chao Li\*, Lianru Gao, “Latent Diffusion Prior Enhanced Frequency-Aware Deep Unfolding Network for Hyperspectral Image Denoising,” _IEEE Transactions on Geoscience and Remote Sensing_, DOI: 10.1109/TGRS.2026.3731221, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11683243)
+- Zhe-Min Wei, **Yu-Bang Zheng**, Heng-Chao Li\*, Lianru Gao, “Latent Diffusion Prior Enhanced Frequency-Aware Deep Unfolding Network for Hyperspectral Image Denoising,” _IEEE Transactions on Geoscience and Remote Sensing_,  vol. 64, art no. 5528216, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11683243)
 
 - Bin Xiao, **Yu-Bang Zheng**, Heng-Chao Li\*, “High-Order Tensor Completion via A Learnable T-product-Induced Fully-Connected Tensor Network Decomposition,” _Pattern Recognition_, vol. 180, pp. 114332, 2026. [[Website]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326012975)
 
