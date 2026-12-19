@@ -13,7 +13,7 @@ author_profile: true
 
 - **Yu-Bang Zheng**, Xi-Le Zhao\*, Heng-Chao Li\*, Junhua Zeng, Chao Li, Qibin Zhao, Ting-Zhu Huang, Qing Zhu, “A Structure-Revealing Tensor Network Paradigm and Its Applications,” _IEEE Transactions on Pattern Analysis and Machine Intelligence_, vol. 49, no. 1, pp. 560-577, 2027. [[Website]](https://ieeexplore.ieee.org/document/11699103) [[PDF]](https://yubangzheng.github.io/papers/TPAMI_SVDinsTN_Zheng.pdf) [[Code_MATLAB]](https://yubangzheng.github.io/codes/code_SVDinsTN.zip) [[Code_Python]](https://yubangzheng.github.io/codes/code_SVDinsTN_Python.zip)
 
-Jia-Le Ma, **Yu-Bang Zheng**, Zhi-Wei Shi, Heng-Chao Li, Jian-Li Wang, Chun-Zhong Li\*, “Bilateral Tensor Ring Decomposition With Spectral–Temporal Factor Regularization for Thick Cloud Removal,” _IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing_, vol. 20, pp. 1022-1035, 2027. [[Website]](https://ieeexplore.ieee.org/document/11782672)
+- Jia-Le Ma, **Yu-Bang Zheng**, Zhi-Wei Shi, Heng-Chao Li, Jian-Li Wang, Chun-Zhong Li\*, “Bilateral Tensor Ring Decomposition With Spectral–Temporal Factor Regularization for Thick Cloud Removal,” _IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing_, vol. 20, pp. 1022-1035, 2027. [[Website]](https://ieeexplore.ieee.org/document/11782672)
 
 
 
