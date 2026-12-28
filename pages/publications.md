@@ -19,7 +19,7 @@ author_profile: true
 
 ### 2026
 
-- Zhi-Wei Shi, **Yu-Bang Zheng\***, Heng-Chao Li, “Self-Attention Driven Tensor Representation for High-Order Data Recovery,” _Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 26399-26408, 2026. [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.pdf) [[Poster]](https://yubangzheng.github.io/papers/Poster_SADTR.pdf) (<span style="color:red">Poster Highlight</span>)
+- Zhi-Wei Shi, **Yu-Bang Zheng\***, Heng-Chao Li, “Self-Attention Driven Tensor Representation for High-Order Data Recovery,” _Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 26399-26408, 2026. [[Website]](https://ieeexplore.ieee.org/document/11786890) [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.pdf) [[Poster]](https://yubangzheng.github.io/papers/Poster_SADTR.pdf) (<span style="color:red">Poster Highlight</span>)
 
 - Tian-Yu Ma, Heng-Chao Li, **Yu-Bang Zheng\***, Lianru Gao, Qian Du, “Low-Rank Tensor Representation Learning Network for Robust Hyperspectral Image Classification Against Adversarial Attacks,” _IEEE Transactions on Circuits and Systems for Video Technology_, vol. 36, no. 12, pp. 18700-18714, 2026. [[Website]](https://ieeexplore.ieee.org/abstract/document/11667064)
 
@@ -63,7 +63,7 @@ author_profile: true
 
 - Wei-Jian Huang, Li Huang, Tai-Xiang Jiang\*, **Yu-Bang Zheng**, Guisong Liu, “Efficient FCTN Decomposition with Structural Sparsity for Noisy Tensor Completion,” _IEEE Transactions on Big Data_, vol. 11, no. 6, pp. 3225-3239, 2025. [[Website]](https://ieeexplore.ieee.org/document/11077440)
 
-- Zhe-Min Wei, Heng-Chao Li\*, **Yu-Bang Zheng**, Jian-Li Wang, Qian Du, “ULADiff: Unmixing-Guided Learnable Abundance-Latent Diffusion for Hyperspectral Image Denoising,” _IEEE Transactions on Geoscience and Remote Sensing_, vol. 63, art no. 5530015, pp. 1-15, 2025. [[Website]](https://ieeexplore.ieee.org/document/11386834)
+- Zhe-Min Wei, Heng-Chao Li\*, **Yu-Bang Zheng**, Jian-Li Wang, Qian Du, “ULADiff: Unmixing-Guided Learnable Abundance-Latent Diffusion for Hyperspectral Image Denoising,” _IEEE Transactions on Geoscience and Remote Sensing_, vol. 63, art no. 5530015, pp. 1-15, 2025. [[Website]](https://ieeexplore.ieee.org/abstract/document/11244146)
 
 - Bin Xiao, Heng-Chao Li\*, Rui Wang, **Yu-Bang Zheng**, “Fully-Connected Tensor Network Decomposition with Gradient Factors Regularization for Robust Tensor Completion,” _Signal Processing_, vol. 233, pp. 109933, 2025. [[Website]](https://www.sciencedirect.com/science/article/abs/pii/S0165168425000489)
 
